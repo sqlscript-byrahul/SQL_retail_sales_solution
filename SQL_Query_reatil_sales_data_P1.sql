@@ -1,10 +1,10 @@
--- Create database naming ratil_sales
+-- Create a database named retail_sales
 
 CREATE DATABASE retail_sales;
 
 USE retail_sales;
 
--- Then ccreated table under ratil_sales database naming sales_data
+-- Then created a table named sales_data under the retail_sales database
 
 CREATE TABLE sales_data (
 	transaction_id INT PRIMARY KEY,
@@ -26,7 +26,7 @@ FROM sales_data;
 
 SELECT * FROM sales_data;
 
--- Step 1:- DATA CLEANING - Finding if there are any rows which is NULL
+-- Step 1:- DATA CLEANING - Checking for any rows with NULL values
 
 SELECT * FROM sales_data
 	WHERE 
@@ -83,19 +83,19 @@ transaction_id IS NULL
 		total_sale IS NULL;
         
 
--- Step 3:- DATA EXPLORATION - How many sales we have?
+-- Step 3:- DATA EXPLORATION - How many sales do we have?
 
 SELECT COUNT(transaction_id) as total_count_of_sale
 FROM sales_data;
 
 
--- Step 4:- DATA EXPLORATION - How many UNIQUE customers we have?
+-- Step 4:- DATA EXPLORATION - How many UNIQUE customers do we have?
 
 SELECT COUNT(DISTINCT customer_id) as total_count_of_customer
 FROM sales_data;
 
 
--- Step 5:- DATA EXPLORATION - How many UNIQUE categories we have?
+-- Step 5:- DATA EXPLORATION - How many UNIQUE categories do we have?
   
 SELECT COUNT(DISTINCT category) as total_count_of_category
 FROM sales_data;
